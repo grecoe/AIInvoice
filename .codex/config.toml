@@ -1,0 +1,4 @@
+# Root project settings; instructions live in ../AGENTS.md.
+# Review the project before granting trust. No MCP service is required.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"

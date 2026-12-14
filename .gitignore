@@ -1,0 +1,64 @@
+# Collection-wide protections; preserve each example's own .gitignore as well.
+# Private directories match at every depth, including the collection root.
+Data/
+CalendarData/
+Invoices/
+private/
+input/
+output/
+*.ics
+**/Templates/BU.docx
+**/Templates/DPC.docx
+**/Templates/Harvard.docx
+**/Templates/MCDHH.docx
+**/Templates/private/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+*google-client*.json
+token*.json
+*.pem
+*.key
+
+# Existing Codex .NET and editor protections, extended to the collection.
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+ScaffoldingReadMe.txt
+*.nupkg
+*.snupkg
+~$*
+*~
+CodeCoverage/
+*.binlog
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml

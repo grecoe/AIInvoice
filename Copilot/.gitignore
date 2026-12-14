@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+*google-client*.json
+token*.json
+*.pem
+*.key
+private/
+output/
+CalendarData/
+Invoices/
+Data/
+*.ics
+# Private source invoices; only synthetic *TemplateNew.docx files may be published.
+Templates/BU.docx
+Templates/DPC.docx
+Templates/Harvard.docx
+Templates/MCDHH.docx
+Templates/private/

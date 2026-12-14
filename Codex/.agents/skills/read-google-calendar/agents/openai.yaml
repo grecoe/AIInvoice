@@ -1,0 +1,7 @@
+interface:
+  display_name: "Read calendar and create invoices"
+  short_description: "Create consolidated date-span invoices and report totals"
+  default_prompt: "Use $read-google-calendar to read my local ICS export and create consolidated invoices for valid unprocessed jobs in the requested date span. Report created/recovered paths, total invoiced, and remaining pending jobs. Ask for the start date only if I have not supplied one."
+
+policy:
+  allow_implicit_invocation: true
